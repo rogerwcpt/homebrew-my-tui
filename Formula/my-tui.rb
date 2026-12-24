@@ -5,8 +5,8 @@ class MyTui < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rogerwcpt/weissdigital-my-tui/releases/download/v0.1.25/my-tui-0.1.25-osx-arm64.tar.gz"
-      sha256 "63099423544e7fb9693dfcfbbbd26b629f608d7429738bc6124483b0ecada1f1"
+      url "https://github.com/rogerwcpt/weissdigital-my-tui/releases/download/v0.1.26/my-tui-0.1.26-osx-arm64.tar.gz"
+      sha256 "e8e75923bdf8f5fac46388db3561c5f572a9d1a7d26fd813f032e942d59ceb1e"
     end
   end
 
